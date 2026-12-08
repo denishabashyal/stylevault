@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf8f2">
+    <meta name="description" content="Search and filter StyleVault outfits by category, occasion and garment.">
+    <title>Explore Outfits | StyleVault</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="explore">
+<noscript><p class="noscript">StyleVault needs JavaScript turned on.</p></noscript>
+<div id="app-header"></div>
+<main id="main">
+    <section class="page-hero" id="exploreHero">
+        <img class="page-hero__bg" id="heroBg" alt="" hidden>
+        <div class="container page-hero__inner">
+            <nav class="crumbs" aria-label="Breadcrumb">
+                <a href="index.html">Home</a><span aria-hidden="true">/</span><span id="crumbCurrent">Explore</span>
+            </nav>
+            <h1 class="page-title" id="exploreTitle">Explore <em>every look</em></h1>
+            <p class="page-sub" id="exploreSub">Search, filter and save looks from every edit in the vault.</p>
+        </div>
+    </section>
+
+    <div class="cat-tabs-wrap">
+        <nav class="container cat-tabs" id="catTabs" aria-label="Categories"></nav>
+    </div>
+
+    <section class="section section--tight">
+        <div class="container">
+            <form class="filters" id="filters" action="explore.html" method="get" role="search">
+                <div class="filters__search">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+                    <label class="sr-only" for="q">Search outfits</label>
+                    <input type="search" id="q" name="q" maxlength="100" placeholder="Search looks, fabrics, pieces&hellip;" autocomplete="off">
+                </div>
+                <label class="select"><span>Category</span><select name="category"></select></label>
+                <label class="select"><span>Occasion</span><select name="occasion"></select></label>
+                <label class="select"><span>Garment</span><select name="garment"></select></label>
+                <label class="select"><span>Sort by</span><select name="sort"></select></label>
+            </form>
+            <div class="results-bar">
+                <p id="resultsCount"></p>
+                <a href="explore.html" class="link-underline" id="clearFilters" hidden>Clear all filters</a>
+            </div>
+            <div id="results" class="results-live"></div>
+        </div>
+    </section>
+</main>
+<div id="app-footer"></div>
+</body>
+</html>

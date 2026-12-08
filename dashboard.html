@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf8f2">
+    <meta name="description" content="StyleVault collection statistics and recent submissions.">
+    <title>Dashboard | StyleVault</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="dashboard">
+<noscript><p class="noscript">StyleVault needs JavaScript turned on.</p></noscript>
+<div id="app-header"></div>
+<main id="main">
+    <section class="page-hero">
+        <div class="container page-hero__inner">
+            <p class="eyebrow">Collection activity</p>
+            <h1 class="page-title">The <em>dashboard</em></h1>
+            <p class="page-sub">A live look at the vault: what is inside, what is new and what you have been saving.</p>
+        </div>
+    </section>
+
+    <section class="section section--tight">
+        <div class="container">
+            <div class="stats">
+                <div class="stat stat--dark reveal"><p class="stat__label">Total outfits</p><p class="stat__value" id="statTotal">0</p><p class="stat__foot">across 9 edits</p></div>
+                <div class="stat reveal"><p class="stat__label">Community submissions</p><p class="stat__value" id="statSubs">0</p><p class="stat__foot"><a href="submit.html">Add yours &rarr;</a></p></div>
+                <div class="stat reveal"><p class="stat__label">In your vault</p><p class="stat__value" id="statVault">0</p><p class="stat__foot"><a href="vault.html">Open My Vault &rarr;</a></p></div>
+                <div class="stat reveal"><p class="stat__label">Your submissions</p><p class="stat__value" id="statMine">0</p><p class="stat__foot">shared from this browser</p></div>
+                <div class="stat reveal"><p class="stat__label">Looks viewed</p><p class="stat__value" id="statViews">0</p><p class="stat__foot">by you, and counting</p></div>
+            </div>
+
+            <div class="dash-grid">
+                <div class="panel reveal"><div class="panel__head"><h2>Outfits by <em>category</em></h2></div><ul class="bars" id="categoryBars"></ul></div>
+                <div class="panel reveal"><div class="panel__head"><h2>By <em>occasion</em></h2></div><ul class="bars bars--gold" id="occasionBars"></ul></div>
+                <div class="panel reveal"><div class="panel__head"><h2>Recently <em>viewed</em></h2></div><ol class="history" id="history"></ol></div>
+            </div>
+
+            <div class="panel reveal">
+                <div class="panel__head">
+                    <h2>Recent <em>submissions</em></h2>
+                    <a href="submit.html" class="btn btn--dark btn--sm">Submit a look</a>
+                </div>
+                <div id="recent"></div>
+            </div>
+        </div>
+    </section>
+</main>
+<div id="app-footer"></div>
+</body>
+</html>

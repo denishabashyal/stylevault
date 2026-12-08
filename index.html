@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf8f2">
+    <meta name="description" content="StyleVault: a curated edit of outfit inspiration. Explore looks, save favourites and share your style.">
+    <title>The Outfit Edit | StyleVault</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="home">
+<noscript><p class="noscript">StyleVault needs JavaScript turned on.</p></noscript>
+<div id="app-header"></div>
+<main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+        <picture class="hero__media">
+            <source media="(max-width: 700px)" srcset="assets/images/hero-mobile.webp">
+            <img src="assets/images/hero.webp" alt="A deep red evening gown in motion on a sunlit travertine terrace" fetchpriority="high">
+        </picture>
+        <div class="hero__content container">
+            <p class="eyebrow hero__kicker">The Winter Edit &nbsp;&middot;&nbsp; Issue N&ordm;&nbsp;12</p>
+            <h1 class="hero__title" id="hero-title">The art of<br><em>getting dressed.</em></h1>
+            <p class="hero__lede"><span id="totalLooks">15</span> curated looks across nine edits, from evening tailoring to a slow Sunday in linen. Find yours, save it and wear it your way.</p>
+            <div class="hero__actions">
+                <a href="explore.html" class="btn btn--dark">Explore the edit <span class="arrow" aria-hidden="true">&rarr;</span></a>
+                <a href="submit.html" class="btn btn--outline">Submit your style</a>
+            </div>
+        </div>
+        <a class="hero__caption" href="explore.html?category=Formal">
+            <small>On the cover</small>
+            <span>The Formal Edit <span class="arrow" aria-hidden="true">&rarr;</span></span>
+        </a>
+    </section>
+
+    <section class="section edits" aria-labelledby="edits-title">
+        <div class="container section-head section-head--split">
+            <div>
+                <p class="eyebrow">Shop by mood</p>
+                <h2 class="section-title" id="edits-title">The <em>edits</em></h2>
+            </div>
+            <p class="section-sub">Every look belongs to an edit. Choose the mood that fits your day.</p>
+        </div>
+        <div class="edits__rail" id="editsRail" tabindex="0" aria-label="Style categories"></div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="picks-title">
+        <div class="container">
+            <div class="section-head section-head--split">
+                <div>
+                    <p class="eyebrow">Curated by our editors</p>
+                    <h2 class="section-title" id="picks-title">Editor&rsquo;s <em>picks</em></h2>
+                </div>
+                <a href="explore.html" class="link-arrow">View all outfits <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <div class="picks" id="picks"></div>
+        </div>
+    </section>
+
+    <section class="quote-band">
+        <div class="container quote-band__inner reveal">
+            <span class="quote-band__mark" aria-hidden="true">&ldquo;</span>
+            <blockquote>Style is a way to say who you are<br>without having to speak.</blockquote>
+            <p class="eyebrow">The StyleVault philosophy</p>
+        </div>
+    </section>
+
+    <section class="section" aria-labelledby="latest-title">
+        <div class="container">
+            <div class="section-head section-head--split">
+                <div>
+                    <p class="eyebrow">Fresh to the vault</p>
+                    <h2 class="section-title" id="latest-title">Just <em>in</em></h2>
+                </div>
+                <a href="explore.html?sort=newest" class="link-arrow">See what&rsquo;s new <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <div class="grid grid--4" id="latest"></div>
+        </div>
+    </section>
+
+    <section class="split-cta">
+        <div class="split-cta__media reveal">
+            <img src="assets/images/salt-saffron.webp" alt="A printed rust maxi dress by the sea" loading="lazy">
+        </div>
+        <div class="split-cta__body reveal">
+            <p class="eyebrow">From the community</p>
+            <h2 class="section-title">Your wardrobe,<br><em>our next cover.</em></h2>
+            <p>Put together a look you love? Share it with StyleVault. Upload a photo, list the pieces and add the tips that make it work.</p>
+            <ul class="ticks">
+                <li>Upload or drag in a photo of your outfit</li>
+                <li>List your wardrobe pieces and styling notes</li>
+                <li>See it on the dashboard and in the collection</li>
+            </ul>
+            <a href="submit.html" class="btn btn--gold">Submit your style <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+    </section>
+
+    <section class="values" aria-label="How StyleVault works">
+        <div class="container values__grid">
+            <div class="reveal"><span class="values__num">01</span><h3>Discover</h3><p>Browse nine edits, then filter by occasion and garment.</p></div>
+            <div class="reveal"><span class="values__num">02</span><h3>Save</h3><p>Tap the heart to keep any look in your personal Vault.</p></div>
+            <div class="reveal"><span class="values__num">03</span><h3>Style</h3><p>Every look comes with wardrobe pieces and styling notes.</p></div>
+            <div class="reveal"><span class="values__num">04</span><h3>Share</h3><p>Upload your own outfit and inspire the community.</p></div>
+        </div>
+    </section>
+</main>
+<div id="app-footer"></div>
+</body>
+</html>

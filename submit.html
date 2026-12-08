@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fbf8f2">
+    <meta name="description" content="Share your outfit with the StyleVault community.">
+    <title>Submit Your Style | StyleVault</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="submit">
+<noscript><p class="noscript">StyleVault needs JavaScript turned on.</p></noscript>
+<div id="app-header"></div>
+<main id="main">
+    <section class="submit">
+        <aside class="submit__aside">
+            <img src="assets/images/courtyard.webp" alt="" loading="lazy">
+            <div class="submit__aside-text">
+                <p class="eyebrow eyebrow--gold">From the community</p>
+                <h1 class="page-title">Submit <em>your style</em></h1>
+                <p>Share the pieces, the details and how you put them together. Your look goes live in the collection straight away.</p>
+            </div>
+        </aside>
+
+        <div class="submit__form-wrap">
+            <div class="alert" id="formAlert" role="alert" hidden><strong>Almost there.</strong> Please check the highlighted fields.</div>
+
+            <form class="form" id="submitForm" novalidate>
+                <fieldset>
+                    <legend><span>01</span> The photo</legend>
+                    <label class="dropzone" id="dropzone">
+                        <input type="file" name="photo" id="photo" accept="image/jpeg,image/png,image/webp" aria-describedby="photo-help">
+                        <img id="photoPreview" alt="Preview of your outfit photo" hidden>
+                        <span class="dropzone__prompt">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+                            <strong>Drop your outfit photo here</strong>
+                            <span id="photo-help">or click to browse &middot; JPEG, PNG or WEBP, up to 8&nbsp;MB</span>
+                        </span>
+                    </label>
+                    <p class="field__error" data-error="photo" hidden></p>
+                </fieldset>
+
+                <fieldset>
+                    <legend><span>02</span> The look</legend>
+                    <div class="field">
+                        <label for="title">Name your look <abbr title="required">*</abbr></label>
+                        <input type="text" id="title" name="title" maxlength="100" placeholder="e.g. A Sunday in linen">
+                        <p class="field__error" data-error="title" hidden></p>
+                    </div>
+                    <div class="field">
+                        <span class="field__label" id="cat-label">Category <abbr title="required">*</abbr></span>
+                        <div class="chips" id="categoryChips" role="radiogroup" aria-labelledby="cat-label"></div>
+                        <p class="field__error" data-error="category" hidden></p>
+                    </div>
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="occasion">Occasion <small>(optional)</small></label>
+                            <select id="occasion" name="occasion"></select>
+                        </div>
+                        <div class="field">
+                            <label for="garment">Key garment <small>(optional)</small></label>
+                            <select id="garment" name="garment"></select>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="description">Describe the look <abbr title="required">*</abbr></label>
+                        <textarea id="description" name="description" rows="4" maxlength="1200" data-counter placeholder="What are you wearing, and where would you wear it?"></textarea>
+                        <p class="field__error" data-error="description" hidden></p>
+                    </div>
+                    <div class="field">
+                        <label for="tips">Styling tips <abbr title="required">*</abbr> <small>(one per line)</small></label>
+                        <textarea id="tips" name="tips" rows="4" maxlength="1000" data-counter placeholder="Roll the cuffs to the forearm&#10;Half-tuck the shirt&#10;Finish with gold hoops"></textarea>
+                        <p class="field__error" data-error="tips" hidden></p>
+                    </div>
+                    <div class="field">
+                        <label for="pieces">Wardrobe pieces <small>(optional, one per line)</small></label>
+                        <textarea id="pieces" name="pieces" rows="3" maxlength="500" data-counter placeholder="Blue striped shirt&#10;Ecru trousers&#10;Canvas tote"></textarea>
+                    </div>
+                    <div class="field">
+                        <span class="field__label">Colour palette <small>(optional)</small></span>
+                        <div class="palette-picker" id="palettePicker">
+                            <input type="color" value="#111111" aria-label="Colour 1">
+                            <input type="color" value="#fbf8f2" aria-label="Colour 2">
+                            <input type="color" value="#e6dccb" aria-label="Colour 3">
+                            <input type="color" value="#c8a96a" aria-label="Colour 4">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend><span>03</span> About you</legend>
+                    <div class="field">
+                        <label for="author">Your name <abbr title="required">*</abbr></label>
+                        <input type="text" id="author" name="author" maxlength="60" autocomplete="name" placeholder="How you&rsquo;d like to be credited">
+                        <p class="field__error" data-error="author" hidden></p>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="btn btn--gold btn--block">Publish to the vault <span class="arrow" aria-hidden="true">&rarr;</span></button>
+                <p class="form__note">Your look is saved in this browser. By publishing you confirm the photo is yours to share.</p>
+            </form>
+        </div>
+    </section>
+</main>
+<div id="app-footer"></div>
+</body>
+</html>
